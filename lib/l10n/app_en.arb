@@ -1,0 +1,110 @@
+{
+  "@@locale": "en",
+
+  
+  "onBoardingTitle1": "Find Your Next Favorite Movie Here",
+  "onBoardingDesc1": "Get access to a huge library of movies to suit all tastes. You will surely like it.",
+  "onBoardingTitle2": "Discover Movies",
+  "onBoardingDesc2": "Explore a vast collection of movies in all qualities and genres. Find your next favorite film with ease.",
+  "onBoardingTitle3": "Explore All Genres",
+  "onBoardingDesc3": "Discover movies from every genre, in all available qualities. Find something new and exciting to watch every day.",
+  "onBoardingTitle4": "Create Watchlists",
+  "onBoardingDesc4": "Save movies to your watchlist to keep track of what you want to watch next. Enjoy films in various qualities and genres.",
+  "onBoardingTitle5": "Rate, Review, and Learn",
+  "onBoardingDesc5": "Share your thoughts on the movies you've watched. Dive deep into film details and help others discover great movies with your reviews.",
+  "onBoardingTitle6": "Start Watching Now",
+  "exploreNow": "Explore Now",
+  "next": "Next",
+  "back": "Back",
+  "finish": "Finish",
+
+
+  "email": "Email",
+  "password": "Password",
+  "forgetPassword": "Forget Password ?",
+  "login": "Login",
+  "dontHaveAccount": "Don't Have Account ?",
+  "createOne": "Create One",
+  "or": "OR",
+  "loginWithGoogle": "Login With Google",
+
+
+  "register": "Register",
+  "avatar": "Avatar",
+  "name": "Name",
+  "confirmPassword": "Confirm Password",
+  "phoneNumber": "Phone Number",
+  "createAccount": "Create Account",
+  "alreadyHaveAccount": "Already Have Account ?",
+
+
+  "forgetPasswordTitle": "Forget Password",
+  "verifyEmail": "Verify Email",
+  "emailRequired": "Email is required",
+  "invalidEmail": "Please enter a valid email address",
+  "passwordRequired": "Password is required",
+  "invalidPassword": "Password must be at least 8 characters with a special character",
+  "confirmPasswordRequired": "Please confirm your password",
+  "passwordsDoNotMatch": "Passwords do not match",
+  "nameRequired": "Name is required",
+  "invalidName": "Name must be between 3 and 15 characters",
+  "phoneRequired": "Phone number is required",
+  "invalidPhone": "Please enter a valid Egyptian phone number",
+
+  "availableNow": "Available Now",
+  "watchNow": "Watch Now",
+  "action": "Action",
+  "seeMore": "See More",
+
+  "search": "Search",
+  "noMoviesFound": "No movies found",
+  "tryAgain": "Try Again",
+
+ 
+  "browse": "Browse",
+  "adventure": "Adventure",
+  "animation": "Animation",
+
+
+  "movieDetails": "Movie Details",
+  "watch": "Watch",
+  "screenShots": "Screen Shots",
+  "similar": "Similar",
+  "summary": "Summary",
+  "cast": "Cast",
+  "genres": "Genres",
+  "character": "Character",
+  "noSummaryAvailable": "No summary available.",
+  "unableToOpenLink": "Unable to open link.",
+
+
+  "profile": "Profile",
+  "wishList": "Wish List",
+  "history": "History",
+  "editProfile": "Edit Profile",
+  "exit": "Exit",
+  "watchList": "Watch List",
+
+ 
+  "updateProfile": "Update Profile",
+  "pickAvatar": "Pick Avatar",
+  "resetPassword": "Reset Password",
+  "deleteAccount": "Delete Account",
+  "updateData": "Update Data",
+
+  "home": "Home",
+  "accountCreatedSuccessfully": "Account created successfully",
+  "passwordResetSent": "If an account exists for this email, a password reset link has been sent. Check your inbox and spam folder.",
+  "authUserNotFound": "No account found with this email.",
+  "authWrongPassword": "Incorrect password. Please try again.",
+  "authInvalidCredential": "Invalid email or password.",
+  "authEmailAlreadyInUse": "An account already exists with this email.",
+  "authWeakPassword": "The password provided is too weak.",
+  "authUserDisabled": "This account has been disabled.",
+  "authTooManyRequests": "Too many attempts. Please wait a while and try again.",
+  "authOperationNotAllowed": "This sign-in method is not enabled.",
+  "authGoogleSignInFailed": "Google sign-in failed. Please try again.",
+  "authNetworkError": "Check your internet connection and try again.",
+  "authUnknownError": "Something went wrong. Please try again.",
+  "logout": "Logout"
+}
